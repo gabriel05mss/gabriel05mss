@@ -32,6 +32,6 @@ Tenho interesse especial em projetos que conectem estatística, tecnologia e est
 
 📫 E-mail: [gmoreira.silva2005@gmail.com](mailto:gmoreira.silva2005@gmail.com)
 
-💼 LinkedIn: [www.linkedin.com/in/gabriel-moreira-73341a23b](https://www.linkedin.com/in/gabrielm-silva)
+💼 LinkedIn: [www.linkedin.com/in/gabrielm-silva](https://www.linkedin.com/in/gabrielm-silva)
 
 Estou sempre aberto a aprender coisas novas, colaborar em projetos e trocar ideias sobre Estatística, Ciência de Dados, Machine Learning e modelagem quantitativa.
